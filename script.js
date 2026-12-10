@@ -14,7 +14,7 @@ const EN = {
   "nav.terminal": "terminal",
   "nav.contact": "contact",
 
-  "hero.roleSr": "Future systems and network administrator, focused on cybersecurity",
+  "hero.roleSr": "Future systems, network and cybersecurity expert, aiming for a CISO role",
   "hero.lead": "First-year Bachelor student at <strong>SUPINFO</strong> and member of the <strong>infrastructure team</strong> of the school's IT lab. I deploy, monitor and secure: Windows and Linux servers, networks, ITSM tools.",
   "hero.cta1": "./see_projects",
   "hero.cta2": "./contact_me",
@@ -24,7 +24,7 @@ const EN = {
   "hero.photoAlt": "Photo of Adem BOURKI",
 
   "about.title": "cat about_me.txt",
-  "about.p1": "I chose IT to understand how systems work, and then how to protect them. My goal: become a <strong>systems and network administrator</strong>, specialised in <strong>cybersecurity</strong>.",
+  "about.p1": "I chose IT to understand how systems work, and then how to protect them. My goal: become a true <strong>expert in systems, networks and cybersecurity</strong>, then move into leadership roles such as <strong>CISO</strong> (Chief Information Security Officer).",
   "about.p2": "At SUPINFO, I have already built complete infrastructures with a teammate: a GLPI helpdesk over HTTPS on Windows Server, a Zabbix monitoring setup with alerts, and MySQL databases. At the IT lab, I joined the <strong>infrastructure team</strong> to practise on real projects.",
   "about.p4": "I am also part of the <strong>SUPINFO ambassadors</strong> group. When my schedule allows, I represent the school at <strong>open days</strong> and <strong>education fairs</strong>, and present SUPINFO to prospective students.",
   "about.p3": "On the side, I am building my offensive and defensive security skills on <strong>TryHackMe</strong>, step by step.",
@@ -34,7 +34,7 @@ const EN = {
   "about.k5": "involvement",
   "about.v5": "SUPINFO ambassador",
   "about.k3": "goal",
-  "about.v3": "Sys/network admin · Cyber",
+  "about.v3": "Sys/network & cyber expert → CISO",
   "about.k4": "languages",
   "about.v4": "FR · EN (B2) · ES (A2)",
 
@@ -162,8 +162,8 @@ document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click
 
 /* ---------- Texte qui s'écrit tout seul ---------- */
 const ROLES = {
-  fr: ["futur admin systèmes & réseaux", "passionné de cybersécurité", "membre du pôle infra · labo SUPINFO"],
-  en: ["future systems & network admin", "cybersecurity enthusiast", "infra team member · SUPINFO lab"]
+  fr: ["futur expert systèmes, réseaux & cyber", "objectif : RSSI", "passionné de cybersécurité", "membre du pôle infra · labo SUPINFO"],
+  en: ["future systems, network & cyber expert", "goal: CISO", "cybersecurity enthusiast", "infra team member · SUPINFO lab"]
 };
 const typedEl = document.getElementById("typed");
 const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -232,7 +232,7 @@ const T = {
       "  lang        changer de langue (fr/en)",
       "  clear       effacer l'écran"
     ],
-    whoami: ["Adem BOURKI", "Étudiant en Bachelor 1 à SUPINFO · pôle infra du labo", "Ambassadeur SUPINFO (JPO, salons)", "Objectif : administration systèmes & réseaux, cybersécurité"],
+    whoami: ["Adem BOURKI", "Étudiant en Bachelor 1 à SUPINFO · pôle infra du labo", "Ambassadeur SUPINFO (JPO, salons)", "Objectif : expert systèmes, réseaux & cybersécurité, puis RSSI / CISO"],
     skills: ["[sys]    Windows Server, IIS, Debian, DNS, AD CS", "[sup]    Zabbix, GLPI, inventaire, ticketing", "[cyber]  menaces, CIA/AAA, pare-feu, Wi-Fi, TryHackMe", "[bdd]    SQL, MySQL, Merise", "[web]    HTML, CSS, JavaScript"],
     projects: ["glpi-helpdesk     ✔ terminé   (Windows Server, IIS, HTTPS)", "zabbix-monitoring ✔ terminé   (Debian, triggers, alertes)", "supsimulation     … en cours  (MySQL, Merise)", "cinevallee        … soutenance (JavaScript, API)", "boutique-boxe     ✔ terminé   (HTML/CSS, RGAA)"],
     contact: ["email    : adembourki2@hotmail.com", "linkedin : linkedin.com/in/adem-bourki", "github   : github.com/adembourki"],
@@ -250,7 +250,7 @@ const T = {
       "  lang        switch language (fr/en)",
       "  clear       clear the screen"
     ],
-    whoami: ["Adem BOURKI", "1st-year Bachelor student at SUPINFO · lab infra team", "SUPINFO ambassador (open days, fairs)", "Goal: systems & network administration, cybersecurity"],
+    whoami: ["Adem BOURKI", "1st-year Bachelor student at SUPINFO · lab infra team", "SUPINFO ambassador (open days, fairs)", "Goal: systems, network & cybersecurity expert, then CISO"],
     skills: ["[sys]    Windows Server, IIS, Debian, DNS, AD CS", "[mon]    Zabbix, GLPI, inventory, ticketing", "[cyber]  threats, CIA/AAA, firewalls, Wi-Fi, TryHackMe", "[db]     SQL, MySQL, Merise", "[web]    HTML, CSS, JavaScript"],
     projects: ["glpi-helpdesk     ✔ done        (Windows Server, IIS, HTTPS)", "zabbix-monitoring ✔ done        (Debian, triggers, alerts)", "supsimulation     … in progress (MySQL, Merise)", "cinevallee        … defence     (JavaScript, API)", "boxing-shop       ✔ done        (HTML/CSS, RGAA)"],
     contact: ["email    : adembourki2@hotmail.com", "linkedin : linkedin.com/in/adem-bourki", "github   : github.com/adembourki"],
