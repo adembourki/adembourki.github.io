@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adem BOURKI · Portfolio</title>
+  <meta name="description" content="Portfolio d'Adem BOURKI, étudiant en Bachelor à SUPINFO, orienté administration systèmes et réseaux et cybersécurité.">
+  <meta name="author" content="Adem BOURKI">
+  <meta property="og:title" content="Adem BOURKI · Portfolio">
+  <meta property="og:description" content="Étudiant SUPINFO · Administration systèmes & réseaux · Cybersécurité">
+  <meta property="og:image" content="assets/adem-bourki.jpg">
+  <meta name="theme-color" content="#0a0e14">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%230a0e14'/><text x='50' y='66' font-family='monospace' font-size='52' font-weight='700' text-anchor='middle' fill='%2339ff88'>&gt;_</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+
+  <header class="topbar">
+    <a href="#top" class="brand" aria-label="Accueil"><span class="prompt">adem@supinfo</span><span class="dim">:~$</span></a>
+    <nav aria-label="Navigation principale">
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" data-i18n-aria="menu" aria-label="Ouvrir le menu">☰</button>
+      <ul id="menu">
+        <li><a href="#about" data-i18n="nav.about">à-propos</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">compétences</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">projets</a></li>
+        <li><a href="#path" data-i18n="nav.path">parcours</a></li>
+        <li><a href="#terminal" data-i18n="nav.terminal">terminal</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">contact</a></li>
+      </ul>
+    </nav>
+    <div class="lang" role="group" aria-label="Langue / Language">
+      <button data-lang="fr" aria-pressed="true">FR</button>
+      <button data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <p class="cmd"><span class="prompt">$</span> whoami</p>
+        <h1>Adem <span class="accent">BOURKI</span></h1>
+        <p class="role"><span id="typed" aria-hidden="true"></span><span class="caret" aria-hidden="true">█</span>
+          <span class="sr-only" data-i18n="hero.roleSr">Futur administrateur systèmes et réseaux, orienté cybersécurité</span></p>
+        <p class="lead" data-i18n="hero.lead">Étudiant en 1<sup>re</sup> année de Bachelor à <strong>SUPINFO</strong> et membre du <strong>pôle infra</strong> du laboratoire informatique. Je déploie, je supervise et je sécurise : serveurs Windows et Linux, réseau, outils d'ITSM.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects" data-i18n="hero.cta1">./voir_projets</a>
+          <a class="btn" href="#contact" data-i18n="hero.cta2">./me_contacter</a>
+        </div>
+        <ul class="badges" aria-label="Statut">
+          <li><span class="dot ok"></span><span data-i18n="hero.b1">Labo SUPINFO · pôle infra</span></li>
+          <li><span class="dot warn"></span><span data-i18n="hero.b2">TryHackMe · en apprentissage</span></li>
+        </ul>
+      </div>
+      <figure class="hero-photo">
+        <div class="frame">
+          <img src="assets/adem-bourki.jpg" alt="Photo d'Adem BOURKI" width="600" height="600" data-i18n-alt="hero.photoAlt">
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        </div>
+        <figcaption class="mono dim">// id: adembourki · status: <span class="ok-txt">online</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2><span class="num">01.</span> <span data-i18n="about.title">cat a_propos.txt</span></h2>
+      <div class="about-grid">
+        <div class="card">
+          <p data-i18n="about.p1">J'ai choisi l'informatique pour comprendre comment les systèmes fonctionnent, puis comment les protéger. Mon objectif : devenir <strong>administrateur systèmes et réseaux</strong>, avec une spécialisation en <strong>cybersécurité</strong>.</p>
+          <p data-i18n="about.p2">À SUPINFO, j'ai déjà monté des infrastructures complètes en binôme : un helpdesk GLPI en HTTPS sur Windows Server, une supervision Zabbix avec alertes, et des bases de données MySQL. Au laboratoire, j'ai rejoint le <strong>pôle infra</strong> pour pratiquer sur des projets concrets.</p>
+          <p data-i18n="about.p3">En parallèle, je progresse en sécurité offensive et défensive sur <strong>TryHackMe</strong>, pas à pas.</p>
+        </div>
+        <ul class="facts card mono">
+          <li><span class="k" data-i18n="about.k1">école</span><span class="v">SUPINFO · Bachelor 1</span></li>
+          <li><span class="k" data-i18n="about.k2">labo</span><span class="v" data-i18n="about.v2">Pôle infra</span></li>
+          <li><span class="k" data-i18n="about.k3">objectif</span><span class="v" data-i18n="about.v3">Admin sys/réseau · Cyber</span></li>
+          <li><span class="k" data-i18n="about.k4">langues</span><span class="v" data-i18n="about.v4">FR · EN (B2) · ES (A2)</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2><span class="num">02.</span> <span data-i18n="skills.title">ls ./competences</span></h2>
+      <div class="skills-grid">
+        <article class="card skill featured">
+          <h3><span class="icon" aria-hidden="true">⌘</span> <span data-i18n="skills.sys">Systèmes & services</span></h3>
+          <ul class="tags">
+            <li>Windows Server</li><li>IIS</li><li>Debian</li><li>DNS</li><li data-i18n="skills.cert">Certificats AD CS · HTTPS</li><li data-i18n="skills.vm">Virtualisation (VM)</li>
+          </ul>
+        </article>
+        <article class="card skill featured">
+          <h3><span class="icon" aria-hidden="true">◉</span> <span data-i18n="skills.sup">Supervision & ITSM</span></h3>
+          <ul class="tags">
+            <li>Zabbix</li><li data-i18n="skills.triggers">Triggers & alertes</li><li>GLPI</li><li data-i18n="skills.inv">Inventaire du parc</li><li data-i18n="skills.ticket">Ticketing</li>
+          </ul>
+        </article>
+        <article class="card skill featured">
+          <h3><span class="icon" aria-hidden="true">⛨</span> <span data-i18n="skills.cyber">Réseau & cybersécurité</span></h3>
+          <ul class="tags">
+            <li data-i18n="skills.ip">Adressage IP statique</li><li data-i18n="skills.threats">Menaces & attaques</li><li data-i18n="skills.cia">CIA · AAA · MFA</li><li data-i18n="skills.fw">Pare-feu · Wi-Fi (WPA2/3)</li><li>Cisco IOS (bases)</li><li>TryHackMe</li>
+          </ul>
+        </article>
+        <article class="card skill">
+          <h3><span class="icon" aria-hidden="true">▤</span> <span data-i18n="skills.db">Bases de données</span></h3>
+          <ul class="tags">
+            <li>SQL</li><li>MySQL</li><li>Merise (MCD · MLD)</li><li>phpMyAdmin</li><li>WampServer</li>
+          </ul>
+        </article>
+        <article class="card skill">
+          <h3><span class="icon" aria-hidden="true">&lt;/&gt;</span> <span data-i18n="skills.web">Développement web</span></h3>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li data-i18n="skills.api">API (fetch)</li><li data-i18n="skills.resp">Responsive</li><li data-i18n="skills.a11y">Accessibilité (RGAA)</li>
+          </ul>
+        </article>
+        <article class="card skill">
+          <h3><span class="icon" aria-hidden="true">✦</span> <span data-i18n="skills.soft">Savoir-être</span></h3>
+          <ul class="tags">
+            <li data-i18n="skills.team">Travail en binôme</li><li data-i18n="skills.oral">Soutenances orales</li><li data-i18n="skills.doc">Documentation technique</li><li data-i18n="skills.curious">Curiosité</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2><span class="num">03.</span> <span data-i18n="projects.title">./projets --all</span></h2>
+      <div class="filters" role="group" data-i18n-aria="projects.filterLabel" aria-label="Filtrer les projets">
+        <button class="filter active" data-filter="all" aria-pressed="true" data-i18n="projects.fAll">tout</button>
+        <button class="filter" data-filter="infra" aria-pressed="false">infra</button>
+        <button class="filter" data-filter="cyber" aria-pressed="false">cyber</button>
+        <button class="filter" data-filter="db" aria-pressed="false" data-i18n="projects.fDb">bdd</button>
+        <button class="filter" data-filter="web" aria-pressed="false">web</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="card project" data-cat="infra cyber">
+          <header>
+            <p class="meta mono"><span data-i18n="p.glpi.module">1WICY · Cybersécurité & réseau</span> · <span data-i18n="p.duo">binôme</span></p>
+            <span class="status done" data-i18n="status.done">terminé</span>
+          </header>
+          <h3 data-i18n="p.glpi.title">Helpdesk GLPI sécurisé</h3>
+          <p data-i18n="p.glpi.desc">Preuve de concept d'un outil de suivi des demandes et incidents pour une entreprise, sur un environnement Windows Server avec des postes clients Windows.</p>
+          <ul class="bullets" data-i18n="p.glpi.list">
+            <li>Hébergement de GLPI sur un serveur web <strong>IIS</strong></li>
+            <li>Certificat via <strong>AD CS</strong> : site en <strong>HTTPS</strong>, redirection HTTP → HTTPS</li>
+            <li>URL lisible pour les clients grâce au <strong>DNS</strong></li>
+            <li><strong>Inventaire</strong> automatique des postes de travail</li>
+            <li>Script qui crée un <strong>ticket</strong> quand un disque passe sous 5 % d'espace libre</li>
+          </ul>
+          <ul class="tags small"><li>Windows Server</li><li>IIS</li><li>GLPI</li><li>AD CS</li><li>DNS</li></ul>
+        </article>
+
+        <article class="card project" data-cat="infra">
+          <header>
+            <p class="meta mono"><span data-i18n="p.zbx.module">1SYNE · Supervision</span> · <span data-i18n="p.duo">binôme</span></p>
+            <span class="status done" data-i18n="status.done">terminé</span>
+          </header>
+          <h3 data-i18n="p.zbx.title">Supervision Zabbix d'un service web</h3>
+          <p data-i18n="p.zbx.desc">Mise en place d'une supervision pour garantir la disponibilité du service web interne d'une entreprise fictive, SupCorp.</p>
+          <ul class="bullets" data-i18n="p.zbx.list">
+            <li>3 VM (Debian + Windows Server) avec <strong>adressage IP statique</strong></li>
+            <li>Serveur <strong>Zabbix</strong> + MySQL + Nginx/PHP sous Debian</li>
+            <li>Agents Zabbix sur Windows (MSI) et Linux, templates appliqués</li>
+            <li><strong>Triggers</strong> : service IIS (w3svc), ping, charge CPU, espace disque</li>
+            <li>Sévérités différenciées et tests d'incidents réels (arrêt d'IIS, VM éteinte)</li>
+          </ul>
+          <ul class="tags small"><li>Zabbix</li><li>Debian</li><li>Windows Server</li><li>Nginx</li><li>MySQL</li></ul>
+        </article>
+
+        <article class="card project" data-cat="db">
+          <header>
+            <p class="meta mono"><span data-i18n="p.sgbd.module">1SGBD · Bases de données</span></p>
+            <span class="status wip" data-i18n="status.wip">en cours</span>
+          </header>
+          <h3>SupSimulation</h3>
+          <p data-i18n="p.sgbd.desc">Projet de conception et d'exploitation de bases de données relationnelles, à partir de la base d'exemple MySQL <code>world</code> (pays, villes, langues).</p>
+          <ul class="bullets" data-i18n="p.sgbd.list">
+            <li>Modélisation avec la méthode <strong>Merise</strong></li>
+            <li>Scripts <strong>SQL</strong> par région, avec contrôle de l'intégrité des clés étrangères</li>
+            <li>Analyse des limites du modèle existant</li>
+          </ul>
+          <ul class="tags small"><li>MySQL</li><li>SQL</li><li>Merise</li><li>phpMyAdmin</li></ul>
+        </article>
+
+        <article class="card project" data-cat="web">
+          <header>
+            <p class="meta mono"><span data-i18n="p.cine.module">1WEB1 · JavaScript</span> · <span data-i18n="p.duo">binôme</span></p>
+            <span class="status wip" data-i18n="status.oral">soutenance déc. 2026</span>
+          </header>
+          <h3>CinéVallée</h3>
+          <p data-i18n="p.cine.desc">Site web pour un cinéma : les spectateurs parcourent le catalogue et recherchent des films en temps réel.</p>
+          <ul class="bullets" data-i18n="p.cine.list">
+            <li>Données de films récupérées via une <strong>API</strong> (<code>fetch</code>)</li>
+            <li>Recherche dynamique sans rechargement de page, avec un délai de frappe (debounce)</li>
+            <li>Gestion des erreurs pour un site fiable</li>
+          </ul>
+          <ul class="tags small"><li>JavaScript</li><li>API</li><li>DOM</li><li>HTML/CSS</li></ul>
+        </article>
+
+        <article class="card project" data-cat="web">
+          <header>
+            <p class="meta mono"><span data-i18n="p.html.module">1HTML · Intégration web</span> · <span data-i18n="p.solo">individuel</span></p>
+            <span class="status done" data-i18n="status.done">terminé</span>
+          </header>
+          <h3 data-i18n="p.html.title">Boutique en ligne pour un club de boxe</h3>
+          <p data-i18n="p.html.desc">Site e-commerce complet en HTML/CSS, réalisé dans le cadre d'un projet d'école en prenant pour thème l'association Ami Boxing d'Herblay (site non officiel).</p>
+          <ul class="bullets" data-i18n="p.html.list">
+            <li>Accueil, 4 catégories, 8 fiches produits, panier, support, page 404</li>
+            <li><strong>Responsive</strong> : ordinateur, tablette et mobile</li>
+            <li><strong>Accessibilité</strong> selon le RGAA, avec un rapport de conformité WCAG</li>
+            <li>Formulaire de contact relié à une boîte mail</li>
+          </ul>
+          <ul class="tags small"><li>HTML</li><li>CSS</li><li>RGAA</li><li>Responsive</li></ul>
+        </article>
+
+        <article class="card project lab" data-cat="infra cyber">
+          <header>
+            <p class="meta mono"><span data-i18n="p.lab.module">Laboratoire SUPINFO</span></p>
+            <span class="status wip" data-i18n="status.started">démarré</span>
+          </header>
+          <h3 data-i18n="p.lab.title">Pôle infra & TryHackMe</h3>
+          <p data-i18n="p.lab.desc">Au laboratoire informatique de SUPINFO, je travaille avec le pôle infra sur des projets d'infrastructure. En parallèle, je m'entraîne sur TryHackMe pour développer mes compétences en cybersécurité.</p>
+          <p class="mono dim small-txt" data-i18n="p.lab.soon">// les prochains projets arrivent ici</p>
+        </article>
+      </div>
+      <p class="note mono dim" data-i18n="projects.note">// Projets d'école : le code et les captures sont disponibles sur demande.</p>
+    </section>
+
+    <!-- PATH -->
+    <section id="path" class="section">
+      <h2><span class="num">04.</span> <span data-i18n="path.title">history | parcours</span></h2>
+      <ol class="timeline">
+        <li>
+          <span class="when mono" data-i18n="path.t1when">2026 → aujourd'hui</span>
+          <h3 data-i18n="path.t1">Bachelor en informatique · SUPINFO</h3>
+          <p data-i18n="path.t1d">1<sup>re</sup> année : systèmes, réseaux, cybersécurité, bases de données, développement web.</p>
+        </li>
+        <li>
+          <span class="when mono" data-i18n="path.t2when">2026 → aujourd'hui</span>
+          <h3 data-i18n="path.t2">Laboratoire informatique SUPINFO · pôle infra</h3>
+          <p data-i18n="path.t2d">Projets d'infrastructure en équipe, en dehors des cours.</p>
+        </li>
+        <li>
+          <span class="when mono" data-i18n="path.t3when">Lycée</span>
+          <h3 data-i18n="path.t3">Baccalauréat général</h3>
+          <p data-i18n="path.t3d">Spécialités Mathématiques, NSI (Numérique et sciences informatiques) et AMC (Anglais, monde contemporain).</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- TERMINAL -->
+    <section id="terminal" class="section">
+      <h2><span class="num">05.</span> <span data-i18n="term.title">./terminal_interactif</span></h2>
+      <p class="dim" data-i18n="term.hint">Tape <code>help</code> pour voir les commandes disponibles.</p>
+      <div class="term card" role="region" data-i18n-aria="term.label" aria-label="Terminal interactif">
+        <div class="term-bar"><span></span><span></span><span></span><p class="mono">adem@supinfo: ~</p></div>
+        <div class="term-body mono" id="term-out" aria-live="polite"></div>
+        <form class="term-input mono" id="term-form" autocomplete="off">
+          <label for="term-cmd"><span class="prompt">adem@supinfo</span><span class="dim">:~$</span></label>
+          <input id="term-cmd" type="text" spellcheck="false" autocapitalize="off" aria-describedby="term-out">
+        </form>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2><span class="num">06.</span> <span data-i18n="contact.title">ping adem</span></h2>
+      <p class="lead" data-i18n="contact.lead">Une question, un projet, une opportunité ? Écris-moi, je réponds rapidement.</p>
+      <div class="contact-grid">
+        <a class="card contact" href="mailto:adembourki2@hotmail.com">
+          <span class="k mono">email</span><span class="v">adembourki2@hotmail.com</span>
+        </a>
+        <a class="card contact" href="https://www.linkedin.com/in/adem-bourki" target="_blank" rel="noopener">
+          <span class="k mono">linkedin</span><span class="v">in/adem-bourki</span>
+        </a>
+        <a class="card contact" href="https://github.com/adembourki" target="_blank" rel="noopener">
+          <span class="k mono">github</span><span class="v">github.com/adembourki</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono dim">
+    <p>© <span id="year">2026</span> Adem BOURKI · <span data-i18n="footer">fait main, hébergé sur GitHub Pages</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
